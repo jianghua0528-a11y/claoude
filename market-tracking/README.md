@@ -6,10 +6,12 @@
 
 | 路径 | 内容 |
 |---|---|
-| `reports/<日期>.md` | 每期报告。最新一期：[2026-12-02](reports/2026-12-02.md) |
+| `reports/<日期>.md` | 每期完整报告。最新一期：[2026-12-02](reports/2026-12-02.md) |
+| `reports/<日期>-daily.md` | 每日简报：当天资讯、行情、下一个交易日哪些市场可以操作。最新：[2026-12-04](reports/2026-12-04-daily.md) |
 | `watchlist.md` | 观察清单。每条有逻辑、参考价、触发条件、证伪条件和状态，跨期持续更新 |
 | `data/<日期>/` | 当期行情快照（CSV），用来和下一期对比 |
-| `tools/snapshot_stats.py` | 把快照算成涨跌幅表 |
+| `tools/snapshot_stats.py` | 把完整报告的快照算成涨跌幅表 |
+| `tools/daily_table.py` | 把每日快照（`daily_snapshot.csv`）算成当日和较上期报告的涨跌幅表，在 `tools/` 目录下运行 |
 
 ## 每期更新流程
 
